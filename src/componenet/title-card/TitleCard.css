@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.Title-Card{
+    margin-top: 50px;
+    margin-bottom: 30px;
+    padding-right: 10px;
+    
+
+}
+.Title-Card h2{
+    margin-bottom: 8px;
+}
+.card_list{
+     display: flex;
+     gap: 10px;
+     overflow-x: scroll;
+     
+     
+}
+.card_list::-webkit-scrollbar{
+    display: none;
+}
+.card_list img{
+    width:150px;
+    height: 120px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.card_list .card{
+    position: relative;
+    
+}
+.card_list .card p{
+  position: absolute;
+  bottom: 30px;
+  right: 10px;
+  font-size: 20px; 
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+}

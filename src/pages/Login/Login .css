@@ -1,0 +1,112 @@
+.login{
+   height: 100vh;
+   background-image: url(/banner.webp);
+   padding: 20px 8%;
+}
+.login-logo{
+   width:150px;
+}
+.login-form{
+   width: 70%;
+   max-width: 350px;
+   height: 470px;
+   background: rgba(0,0,0,0.75);
+   border-radius: 4px;
+   padding: 50px;
+   margin: auto;
+}
+.login-form input{
+
+   width: 110%;
+   height: 40px;
+   background: #333;
+   color: white;
+   margin:13px 0;  
+   border: 0;
+   outline: 0;
+   border-radius: 4px;
+   padding: 8px 20px;
+   font-size: 14px;
+   font-weight: 500;
+
+}
+.login-form input::placeholder{
+   font-size: 16px;
+   font-weight: 500;
+
+}
+.login-form button{
+   width: 110%;
+   border: 0;
+   outline: 0;
+   padding: 15px;
+   background: #e50914;
+   color: white;
+   border-radius: 4px;
+   font-size: 16px;
+   font-weight: 500;
+   margin-top: 20px;
+align-items: center;
+   cursor: pointer;
+}
+.form-help{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   color: #b3b3b3;
+    font-size: 13px;  
+
+}
+.remember{
+   
+   align-self: center;
+   gap: 8px;
+   font-size: 18px;
+   margin-top: 10px;
+   
+}
+.remember input{
+   width: 18px;
+   height: 16px;    
+}
+.form-switch{
+   margin-top: 15px;
+   color: #737373;
+}
+.form-switch span{
+   margin-left: 6px;
+   color: #fff;
+   font-weight: 500;
+   cursor: pointer;
+}
+
+
+ @media (max-width:500px){
+   .login-form{
+      padding: 20px;
+      margin-top: 30px;
+   }
+ }
+
+
+ .login-spinner{
+   height: 100vh;
+   width: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   
+ }
+ .login-spinner img{
+   width: 200px;
+   }
+   @media (max-width:500px) {
+      .login{
+         padding: 15px,5%;
+      }
+      .login-form{
+         padding: 20px;
+         margin-top: 30px;
+      }
+      
+   }
